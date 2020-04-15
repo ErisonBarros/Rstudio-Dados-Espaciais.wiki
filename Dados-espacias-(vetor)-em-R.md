@@ -1,0 +1,1 @@
+[Dados-Espacias-(vetor)-em-R](https://github.com/ErisonBarros/Dados-Espacias-em-R/wiki/Opera%C3%A7%C3%B5es-com-dados-espacias-(vetor)-em-R)
