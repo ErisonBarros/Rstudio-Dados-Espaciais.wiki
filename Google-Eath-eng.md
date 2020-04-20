@@ -1,0 +1,1 @@
+[https://github.com/gee-community/qgis-earthengine-plugin.git](https://github.com/gee-community/qgis-earthengine-plugin.git)
